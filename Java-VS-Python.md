@@ -28,7 +28,7 @@ When examining the "lighter" algorithms, those which generally take a very short
 
 When looking at the center point algorithm, however, which is by far the "heaviest" of them all, we can see a big difference in performance. The Python program runs a lot slower than the Java one. 
 
-<span style="font-size:larger;">**We did our research<sub>[1](#myfootnote1)</sub> and this is what we believe is the biggest factor that causes this:**</span>  
+<span style="font-size:larger;">**We did our research<sup>[1](#myfootnote1)</sup> and this is what we believe is the biggest factor that causes this:**</span>  
 
 *"Python programs are generally expected to run slower than Java programs, but they also take much less time to develop. Python programs are typically 3-5 times shorter than equivalent Java programs. This difference can be attributed to Python's built-in high-level data types and its dynamic typing. For example, a Python programmer wastes no time declaring the types of arguments or variables, and Python's powerful polymorphic list and dictionary types, for which rich syntactic support is built straight into the language, find a use in almost every Python program. Because of the run-time typing, Python's run time must work harder than Java's. For example, when evaluating the expression a+b, it must first inspect the objects a and b to find out their type, which is not known at compile time. It then invokes the appropriate addition operation, which may be an overloaded user-defined method. Java, on the other hand, can perform an efficient integer or floating-point addition, but requires variable declarations for a and b, and does not allow overloading of the + operator for instances of user-defined classes."*  
 
