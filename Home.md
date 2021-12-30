@@ -1,4 +1,5 @@
-# Comparing our Java program's performance to our Python program's performance:
+# Java VS Python:
+## Comparing our Java program's performance to our Python program's performance
 In this project, we tested the run-times, output correctness, and code writing efficiency of this project, with an almost identical project written in Java.  
 In this test, we tested the run-times and outputs of the following algorithms:  
 Loading a graph from a JSON file, saving a graph to a JSON file, finding the shortest path between two vertices, calculating a TSP route between a set of vertices, and finding a graph's center point.  
